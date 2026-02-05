@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="description" content="Triveni Barla - BTech Computer Science and Machine Learning student">
+<meta name="author" content="Triveni Barla">
+<title>Portfolio</title>
+
+<script src="https://kit.fontawesome.com/a13b018dba.js" crossorigin="anonymous"></script>
+
+<style>
+html { scroll-behavior: smooth; }
+
+#one{
+  background-color:#0D6E6E;
+  color:white;
+  width:100%;
+  height:100px;
+  padding-top:60px;
+  position:fixed;
+  z-index:1;
+  margin-top:-10px;
+}
+
+body{
+  background-color:#121212;
+  color:white;
+  font-family: Arial, sans-serif;
+  margin:0;
+}
+
+/* NAV LINKS */
+#one a{
+  text-decoration:none;
+  padding:10px;
+  float:right;
+  color:white;
+  background-color:#132743;
+  border-radius:42px;
+  margin-right:40px;
+  transition:0.3s;
+}
+#one a:hover{background-color:#00BFA6;}
+
+#two{
+  font-size:60px;
+  font-weight:800;
+  color:white;
+  margin-left:60px;
+  margin-top:-20px;
+}
+
+/* SECTION HEADINGS */
+section{
+  padding:120px 60px 60px 60px;
+  clear:both;
+}
+
+/* HOME SECTION FIX */
+.home-container{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+}
+
+.home-text{
+  width:55%;
+  font-size:28px;
+}
+
+.profile-img{
+  width:350px;
+  height:350px;
+  object-fit:cover;
+  border-radius:50%;
+  border:5px solid #00BFA6;
+  box-shadow:0 0 25px rgba(0,191,166,0.6);
+}
+
+/* ABOUT */
+.about-text{
+  font-size:24px;
+  line-height:1.6;
+}
+
+/* CARDS COMMON STYLE */
+.card{
+  background-color:#1A1A2E;
+  border-radius:30px;
+  padding:20px;
+  width:300px;
+  margin:24px;
+  box-shadow:5px 5px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.card:hover{
+  transform: translateY(-10px) scale(1.05);
+  box-shadow:0 15px 30px rgba(0,191,166,0.4);
+}
+
+/* FLEX SECTIONS */
+.flex-row{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+}
+
+/* EDUCATION STYLE */
+.education-card{
+  border-left:6px solid #00BFA6;
+}
+.education-card h3{color:#00BFA6;}
+.education-card span{color:#FF4C29;font-weight:bold;}
+
+/* CONTACT */
+.contact-info{
+  font-size:22px;
+  margin-left:60px;
+}
+footer{
+  text-align:center;
+  background-color:#00BFA6;
+  color:black;
+  padding:10px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="one">
+<a href="#CONTACT">CONTACT</a>
+<a href="#PROJECTS">PROJECTS</a>
+<a href="#EDUCATION">EDUCATION</a>
+<a href="#SKILLS">SKILLS</a>
+<a href="#ABOUT">ABOUT</a>
+<a href="#HOME">HOME</a>
+<h2 id="two">PORTFOLIO</h2>
+</div>
+
+<section id="HOME">
+  <div class="home-container">
+    <div class="home-text">
+      <h1><span style="color:#00BFA6;">HELLO!</span><br>I am Triveni Barla</h1>
+      <p>This portfolio showcases my skills and achievements, highlighting my growth and dedication to the field of computer science.</p>
+      <br>
+      <a href="https://www.linkedin.com/in/barla-triveni">
+      <i class="fa-brands fa-linkedin fa-2xl" style="color:#00BFA6"></i></a>
+    </div>
+    <img src="img1.jpeg" class="profile-img">
+  </div>
+</section>
+
+<section id="ABOUT">
+  <h2 style="font-size:60px;">AB<span style="color:#00BFA6">OUT</span></h2>
+  <p class="about-text">
+    I am <span style="color:#FF4C29;"><b>Triveni Barla</b></span>, a B.Tech student pursuing Computer Science and Machine Learning (CSM). <br>
+    <b>Father's Name:</b> Jagannatham <br>
+    <b>Location:</b> Vizianagaram, Andhra Pradesh, India.
+  </p>
+</section>
+
+<section id="SKILLS">
+  <h2 style="font-size:60px;"><span style="color:#00BFA6">SKI</span>LLS</h2>
+  <div class="flex-row">
+    <div class="card"><h3 style="color:#00BFA6">Python – 80%</h3><p>Strong understanding of Python including OOP, data structures, and automation applications.</p></div>
+    <div class="card"><h3 style="color:#00BFA6">Java – 80%</h3><p>Experience in object-oriented programming and solving real-world problems using Java.</p></div>
+    <div class="card"><h3 style="color:#00BFA6">C – 70%</h3><p>Knowledge of memory management, pointers, and procedural programming concepts.</p></div>
+    <div class="card"><h3 style="color:#00BFA6">HTML – 90%</h3><p>Proficient in creating structured, semantic, and accessible web pages.</p></div>
+    <div class="card"><h3 style="color:#00BFA6">CSS – 60%</h3><p>Skilled in styling responsive layouts, animations, and modern UI design.</p></div>
+    <div class="card"><h3 style="color:#00BFA6">MongoDB – 80%</h3><p>Hands-on experience managing NoSQL databases and performing CRUD operations.</p></div>
+  </div>
+</section>
+
+<section id="EDUCATION">
+  <h2 style="font-size:60px;">EDUCA<span style="color:#00BFA6">TION</span></h2>
+  <div class="flex-row">
+    <div class="card education-card">
+      <h3>Intermediate MPC <span>65%</span></h3>
+      <p>Sri Satya Sai Junior College, Bobbili<br>2020 – 2022</p>
+    </div>
+    <div class="card education-card">
+      <h3>10<sup>th</sup> <span>9.5 CGPA</span></h3>
+      <p>Zilla Parishad High School, Pedameda Palli<br>2020</p>
+    </div>
+    <div class="card education-card">
+      <h3>B.Tech CSM <span>Pursuing</span></h3>
+      <p>Computer Science and Machine Learning</p>
+    </div>
+  </div>
+</section>
+
+<section id="PROJECTS">
+  <h2 style="font-size:60px;"><span style="color:#00BFA6">PROJ</span>ECTS</h2>
+  <div class="flex-row">
+    <div class="card">
+      <h3 style="color:#00BFA6">Calculator Project</h3>
+      <p>A responsive calculator built using HTML, CSS, and JavaScript to perform arithmetic operations with a clean UI.</p>
+    </div>
+  </div>
+</section>
+
+<section id="CONTACT">
+  <h2 style="font-size:60px;">CONTACT <span style="color:#00BFA6">ME</span></h2>
+  <div class="contact-info">
+    <p><i class="fa-solid fa-phone-volume"></i> 6302199727</p>
+    <p><i class="fa-regular fa-envelope"></i> trivenibarla816@gmail.com</p>
+  </div>
+</section>
+
+<footer>
+© 2026 Triveni Barla All rights reserved.
+</footer>
+
+</body>
+</html>
